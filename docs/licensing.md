@@ -2,7 +2,7 @@
 
 ZUES v2.0.0 replaces the 17 previously reproduced cinematic, director and realistic reference documents with newly written instructional guidance. The orchestration entry point is also rewritten. The five existing human modules remain: the source review records them as newly authored guidance informed by earlier references.
 
-The root MIT notice applies to VishLabs material to the extent VishLabs holds the relevant rights. It does not override third-party rights, applicable CC BY 4.0 conditions, or original copyright notices. Historical license texts and source credits remain in provenance/ and in Git history.
+The root MIT notice applies to VishLabs material to the extent VishLabs holds the relevant rights. It does not override third-party rights, applicable CC BY 4.0 conditions, or original copyright notices. Historical license texts and source credits remain in licenses/, docs/history/ and in Git history.
 
 ## Maintainer and open-source policy
 
@@ -15,4 +15,4 @@ VishLabs is the personal project brand used by the repository maintainer, not a 
 - No third-party executable or model weights are added by this rewrite.
 - Newly written prose is not evidence of clean-room independence. Prior exposure, potential derivative material and earlier public commits remain relevant.
 
-See [historical attribution](../provenance/ATTRIBUTION.md), [human realism source review](../provenance/HUMAN-REALISM.md), and original notices in provenance/. This is a document-based review, not a legal opinion or a verified chain-of-title audit. Review any remaining derivative material before making exclusive ownership claims.
+See [third-party notices](../NOTICE.md), [historical attribution](history/source-attribution.md), [human realism source review](history/human-realism.md), and original notices in [licenses/](../licenses/). This is a document-based review, not a legal opinion or a verified chain-of-title audit. Review any remaining derivative material before making exclusive ownership claims.

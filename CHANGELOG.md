@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0 — Documentation maintenance
+- Consolidated third-party credits into NOTICE.md and relocated unchanged license texts and historical records.
+- Retained the root MIT license and existing skill behavior.
+
+
 ## 2.1.0 — Scene planning and open-source stewardship
 - Added original scene-ledger and revision guidance.
 - Clarified VishLabs personal-brand stewardship and contribution policy.

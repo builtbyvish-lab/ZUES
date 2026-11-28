@@ -7,6 +7,7 @@
 An open-source video direction skill developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
 
 ![Version](https://img.shields.io/badge/version-2.1.0-6366f1?style=flat-square)
+[![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
 ![Type](https://img.shields.io/badge/type-agent%20skill-18181b?style=flat-square)
 ![Mode](https://img.shields.io/badge/mode-prompt%20only-18181b?style=flat-square)
 
@@ -75,7 +76,9 @@ ZUES/
 ├── docs/            # Technical documentation
 ├── examples/        # Illustrative prompts
 ├── tests/           # Manual acceptance scenarios
-├── provenance/      # Licensing and source records
+├── licenses/        # Third-party license texts
+├── NOTICE.md        # Attribution and license scope
+├── LICENSE          # Project license
 ├── .github/         # Contributor templates
 ├── CHANGELOG.md
 └── VALIDATION.md
@@ -94,7 +97,7 @@ ZUES/
 
 ## Contributing and licensing
 
-Contributions are welcome. See our [contribution guidelines](CONTRIBUTING.md) and [licensing and third-party credits](docs/licensing.md).
+Contributions are welcome. See our [contribution guidelines](CONTRIBUTING.md) and [MIT license](LICENSE), subject to the [third-party notices](NOTICE.md).
 
 ---
 
