@@ -1,3 +1,0 @@
-# Intellectual property policy
-
-Use MIT for original contributions only where rights permit. Identify third-party material before inclusion; record exact source and revision, file-level terms, required credits and modifications. Do not include material with unresolved permission. Keep notices accessible in source and distributed packages. Document significant AI assistance and human review; do not assume AI output is exclusively owned or copyrightable. No contributor assignment is implied by submission. Handle credible infringement reports promptly, preserve evidence and seek legal advice when needed. Do not erase historical records merely to hide origins.

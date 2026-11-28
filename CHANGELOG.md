@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0 — Repository cleanup
+- Consolidated repetitive documentation and acceptance criteria; simplified README.
+- Preserved skill behavior, source credits, license texts and historical audit evidence.
+
 ## 2.2.0 — Licensing governance
 - Added baseline file inventory, source register, risk register, release checklist and contribution policy.
 - Retained MIT and third-party notices; no change to prompt behavior.
