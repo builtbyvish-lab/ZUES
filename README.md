@@ -4,7 +4,7 @@
 
 **Intelligent video direction. Human realism. Creative control.**
 
-An AI skill by [VishLabs](https://github.com/builtbyvish-lab).
+Developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
 
 ![Version](https://img.shields.io/badge/version-1.2.0-6366f1?style=flat-square)
 ![Type](https://img.shields.io/badge/type-agent%20skill-18181b?style=flat-square)
@@ -66,7 +66,7 @@ ZUES/
 ├── docs/            # Technical documentation
 ├── examples/        # Illustrative prompts
 ├── tests/           # Manual acceptance scenarios
-├── provenance/      # Upstream notices and audits
+├── provenance/      # Licensing and source records
 ├── .github/         # Contributor templates
 ├── CHANGELOG.md
 └── VALIDATION.md
@@ -85,7 +85,7 @@ ZUES/
 
 ## Contributing and licensing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), [license scope](docs/licensing.md), [attribution](provenance/ATTRIBUTION.md) and [human realism sources](provenance/HUMAN-REALISM.md). Upstream notices remain in their original locations.
+Contributions are welcome. See our [contribution guidelines](CONTRIBUTING.md) and [licensing and third-party credits](docs/licensing.md).
 
 ---
 
