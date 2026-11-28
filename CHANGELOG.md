@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0 — Reference rewrite
+- Replaced 17 active reference documents with newly written guidance and rewrote the orchestration entry point.
+- Preserved existing reference paths and human realism modules.
+- Removed archived copies of upstream skill and changelog documents from the current tree; retained original license notices and historical credits.
+- Added a scoped licensing review. No clean-room, exclusive rights or runtime performance claim.
+
+
 ## 1.2.0 — Architecture and documentation
 - Redesigned the landing page and logical architecture diagram.
 - Added technical guides, examples, manual acceptance criteria and contributor templates.

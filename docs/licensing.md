@@ -1,5 +1,14 @@
-# License scope
+# License scope and source review
 
-The existing repository root LICENSE is retained. It does not relicense third-party materials under a blanket license.
+ZUES v2.0.0 replaces the 17 previously reproduced cinematic, director and realistic reference documents with newly written instructional guidance. The orchestration entry point is also rewritten. The five existing human modules remain: the source review records them as newly authored guidance informed by earlier references.
 
-Consult [attribution](../provenance/ATTRIBUTION.md), [human realism sources](../provenance/HUMAN-REALISM.md) and the original notices under provenance/, including applicable CC BY 4.0 terms. Preserve notices and verify redistribution rights. This is a scope clarification, not a legal audit.
+The root MIT notice applies to VishLabs material to the extent VishLabs holds the relevant rights. It does not override third-party rights, applicable CC BY 4.0 conditions, or original copyright notices. Historical license texts and source credits remain in provenance/ and in Git history.
+
+## Review findings
+- Earlier cinematic and realistic sources were recorded as MIT; preserve their copyright and permission notices where material remains.
+- Earlier director references were recorded as CC BY 4.0, while other director material was MIT. Attribution, license identification and modification indications remain necessary for applicable adapted or reproduced material.
+- Human realism sources included MIT, CC BY 4.0 and mixed or unspecified licensing. Retain the historical review and avoid assuming blanket rights.
+- No third-party executable or model weights are added by this rewrite.
+- Newly written prose is not evidence of clean-room independence. Prior exposure, potential derivative material and earlier public commits remain relevant.
+
+See [historical attribution](../provenance/ATTRIBUTION.md), [human realism source review](../provenance/HUMAN-REALISM.md), and original notices in provenance/. This is a document-based review, not a legal opinion or a verified chain-of-title audit. Review any remaining derivative material before making exclusive ownership claims.

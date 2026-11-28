@@ -6,7 +6,7 @@
 
 Developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
 
-![Version](https://img.shields.io/badge/version-1.2.0-6366f1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0.0-6366f1?style=flat-square)
 ![Type](https://img.shields.io/badge/type-agent%20skill-18181b?style=flat-square)
 ![Mode](https://img.shields.io/badge/mode-prompt%20only-18181b?style=flat-square)
 
@@ -19,6 +19,8 @@ Developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
 ## Overview
 
 ZUES turns creative briefs into structured video-generation prompts through modular guidance for cinematic direction, capture realism, physical continuity and human performance. It is an instruction skill, not a trained model, renderer or API client. Prompt-only use requires no additional generation API key; host assistants and renderers have separate requirements.
+
+Version 2 introduces newly written active reference modules and an updated orchestration workflow. Historical credits and license notices remain available in the licensing documentation.
 
 ## Capabilities
 
@@ -37,7 +39,7 @@ ZUES turns creative briefs into structured video-generation prompts through modu
 flowchart TD
     A[Creative brief] --> B[Interpret intent and constraints]
     B --> C[Route: Cinema / Capture / Product / Sequence]
-    C --> D[12-field shot blueprint and timeline]
+    C --> D[Shot record and timeline]
     D --> E[Relevant reference modules]
     E --> F[Human performance layer if applicable]
     F --> G[Compile for target model]

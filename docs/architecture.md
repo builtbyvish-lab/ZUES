@@ -6,7 +6,7 @@ ZUES is a Markdown-based agent skill. SKILL.md orchestrates the workflow; refere
 | --- | --- |
 | Intake | Identify intent, subject, constraints and missing essentials |
 | Routing | Select CINEMA, CAPTURE, PRODUCT or SEQUENCE |
-| Planning | Build the 12-field blueprint and timeline |
+| Planning | Build the shot record and timeline |
 | Enrichment | Load relevant references and human guidance when applicable |
 | Compilation | Adapt the prompt to verified target capabilities |
 | Preflight | Review anatomy, physics, continuity and contradictions |
@@ -18,4 +18,4 @@ ZUES is a Markdown-based agent skill. SKILL.md orchestrates the workflow; refere
 - [Realistic](../references/realistic/camera-aesthetics.md): capture aesthetics and artifact avoidance.
 - [Human](../references/human/preflight.md): facial performance, body mechanics, acting, speech and 3D planning.
 
-Human guidance is conditional, not a competing route. Provider notes are historical snapshots. Preserve SKILL.md at the root and existing reference paths. Documentation is optional, not a runtime dependency. No bundled inference engine, Blender execution or renderer is implied.
+Human guidance is conditional, not a competing route. Provider guidance requires current capability verification. Preserve SKILL.md at the root and existing reference paths. Documentation is optional, not a runtime dependency. No bundled inference engine, Blender execution or renderer is implied.
