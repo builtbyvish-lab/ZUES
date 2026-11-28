@@ -4,6 +4,10 @@ ZUES v2.0.0 replaces the 17 previously reproduced cinematic, director and realis
 
 The root MIT notice applies to VishLabs material to the extent VishLabs holds the relevant rights. It does not override third-party rights, applicable CC BY 4.0 conditions, or original copyright notices. Historical license texts and source credits remain in provenance/ and in Git history.
 
+## Maintainer and open-source policy
+
+VishLabs is the personal project brand used by the repository maintainer, not a representation that a separate incorporated company holds copyright. The project is intended for open-source use under MIT for original contributions that the relevant rights holders are entitled to license. Existing third-party terms remain applicable to any retained or adapted material. No exclusive ownership, human authorship determination, or clean-room certification is asserted.
+
 ## Review findings
 - Earlier cinematic and realistic sources were recorded as MIT; preserve their copyright and permission notices where material remains.
 - Earlier director references were recorded as CC BY 4.0, while other director material was MIT. Attribution, license identification and modification indications remain necessary for applicable adapted or reproduced material.

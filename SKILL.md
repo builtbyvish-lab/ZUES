@@ -2,7 +2,7 @@
 name: zues
 description: Plan and critique cinematic, documentary, product and multi-shot AI video prompts with human performance, motion continuity and 3D animation guidance.
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 # ZUES | Video direction skill
 
@@ -24,6 +24,9 @@ Default to prompt-only. No additional generation API key is required for the ins
 - Model handoff: references/cinematic/providers.md, references/director/model-notes.md and references/director/negative-prompts.md. The legacy references/realistic/seedance-handoff.md contains generic handoff guidance.
 - Capture realism: references/realistic/camera-aesthetics.md, references/realistic/atmosphere-dictionary.md and references/realistic/anti-ai-checklist.md.
 - Human layer: use references/human/face.md for close-ups; references/human/body.md for movement/contact; references/human/acting-audio.md for performance and speech; references/human/3d.md for rig and animation planning. Always consult references/human/preflight.md for visible human characters. Technical terminology must be translated into observable actions for generic video models.
+
+## ZUES scene ledger
+For complex shots, record four fields before compiling: anchors (identity, geometry, location), transition (initial state, cause, observable action, end state), acquisition (camera, optics, light, sound), and limits (duration, model support, unresolved assumptions). Use references/core/scene-ledger.md to resolve conflicting requirements. Consult references/core/revision.md for targeted revisions. For revision requests compare the proposed change against the original ledger and explicitly preserve unaffected anchors.
 
 ## Continuity rules
 Keep identity, wardrobe, object dimensions, light direction, screen direction and spatial layout stable unless change is intentional. Track each clip's entry and exit states. For product shots preserve visible reference details. Never treat prompt review as an automated validator or actual video benchmark.

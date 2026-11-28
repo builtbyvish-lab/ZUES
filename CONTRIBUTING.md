@@ -1,5 +1,7 @@
-# Contributing
+# Contributing to ZUES
 
-Describe the problem and expected behavior in an issue. Make focused changes on a branch, preserve the skill entry point and reference paths, add a regression scenario, disclose dependencies and preserve upstream notices. Open a pull request with validation evidence.
+ZUES is a personal open-source project maintained under the VishLabs brand. Contributions that improve prompt clarity, scene planning, examples and reproducible evaluation are welcome.
 
-Do not commit credentials, proprietary assets, unlicensed content or fabricated benchmark results. Distinguish manual review from rendering tests.
+Describe the problem and expected behavior, make focused changes, preserve entry points, and add a regression case. Submit only material you have permission to contribute and identify any third-party material and its license. By submitting original material for inclusion, indicate that it is offered under the project's MIT terms; do not assume this transfers copyright or changes third-party terms. Preserve applicable notices.
+
+Disclose AI assistance where material to provenance, and distinguish manual review from actual rendering tests. Do not commit credentials, private assets or fabricated benchmarks.

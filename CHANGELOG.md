@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 — Scene planning and open-source stewardship
+- Added original scene-ledger and revision guidance.
+- Clarified VishLabs personal-brand stewardship and contribution policy.
+- Retained historical credits and applicable licenses; no clean-room or exclusive ownership claim.
+
+
 ## 2.0.0 — Reference rewrite
 - Replaced 17 active reference documents with newly written guidance and rewrote the orchestration entry point.
 - Preserved existing reference paths and human realism modules.
