@@ -9,3 +9,6 @@ Manual regression scenarios (expected routing, not executed model tests):
 - Product-only shot: existing PRODUCT route; no human layer.
 
 No agent runtime or video renderer was invoked; visual realism improvements are intended, not benchmarked.
+
+## 1.2.0 validation scope
+Documentation and structure update. Existing instruction behavior and reference paths retained. See tests/ for proposed manual acceptance criteria. No new agent runtime or rendering benchmark executed.

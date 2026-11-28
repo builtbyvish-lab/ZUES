@@ -2,7 +2,7 @@
 name: zues
 description: Design physically believable cinematic, documentary, product and social video prompts, text-to-video and image-to-video storyboards, model-specific handoffs and targeted revisions. Use for AI video prompting or prompt critique, including human facial performance, body mechanics, gestures, dialogue and 3D animation planning.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 # ZUES — unified video direction skill
 ## Operating contract

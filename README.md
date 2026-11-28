@@ -1,22 +1,96 @@
-# ZUES v1.1.0
-Human Realism update (2026-11-28), based on the supplied v1.0.0. This is an instruction skill, not trained model weights or a video generator.
+<div align="center">
 
-## Installation (Windows PowerShell, Codex)
-Extract the archive, then copy the `zues` directory to your chosen agent's skill directory. Example for a Codex setup that recognizes `$HOME/.agents/skills`:
+# Z U E S
 
-```powershell
-Expand-Archive -Path .\ZUES-v1.1.0.zip -DestinationPath .\ZUES -Force
-New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
-Copy-Item .\ZUES\zues "$HOME\.agents\skills\" -Recurse -Force
+**Intelligent video direction. Human realism. Creative control.**
+
+An AI skill by [VishLabs](https://github.com/builtbyvish-lab).
+
+![Version](https://img.shields.io/badge/version-1.2.0-6366f1?style=flat-square)
+![Type](https://img.shields.io/badge/type-agent%20skill-18181b?style=flat-square)
+![Mode](https://img.shields.io/badge/mode-prompt%20only-18181b?style=flat-square)
+
+[Quick start](#quick-start) · [Architecture](docs/architecture.md) · [Examples](examples/README.md) · [Contributing](CONTRIBUTING.md)
+
+</div>
+
+---
+
+## Overview
+
+ZUES turns creative briefs into structured video-generation prompts through modular guidance for cinematic direction, capture realism, physical continuity and human performance. It is an instruction skill, not a trained model, renderer or API client. Prompt-only use requires no additional generation API key; host assistants and renderers have separate requirements.
+
+## Capabilities
+
+| Domain | Focus |
+| --- | --- |
+| Cinematic direction | Composition, camera, optics, lighting |
+| Capture realism | Documentary and incidental recording aesthetics |
+| Human performance | Facial expression, gaze, body mechanics, gestures, dialogue, 3D planning |
+| Product direction | Material fidelity, geometry, logo preservation |
+| Sequence planning | Shot lists, continuity locks, edit plans |
+| Quality review | Instruction-based anatomy, physics and compatibility checks |
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Creative brief] --> B[Interpret intent and constraints]
+    B --> C[Route: Cinema / Capture / Product / Sequence]
+    C --> D[12-field shot blueprint and timeline]
+    D --> E[Relevant reference modules]
+    E --> F[Human performance layer if applicable]
+    F --> G[Compile for target model]
+    G --> H[Preflight and continuity review]
+    H --> I[Prompt, settings and warnings]
 ```
-Confirm the skill directory for your installed client before copying. Restart/reload the client if needed. For a normal chat, supply SKILL.md as instructions and attach references as needed.
 
-Example: “Use ZUES to produce an 8-second photorealistic luxury garment campaign, vertical, image-to-video, preserve the logo.”
-Example: “Use ZUES to write a natural phone recording of a rainy street; generic model, prompt only.”
+This diagram describes the instruction workflow, not executable inference. See [architecture](docs/architecture.md).
 
-No API clients or original install scripts are bundled. The skill performs instruction-based preflight; it does not implement or run the upstream automated validators. Provider compatibility and rendered quality have not been tested.
+## Quick start
 
-## Human Realism update
-Five routed references cover facial performance, body mechanics, acting and speech, technical 3D planning and preflight. No external API keys are required for prompt-only use. A host assistant and any separately chosen renderer have their own requirements. See CHANGELOG.md and provenance/HUMAN-REALISM.md.
+```bash
+git clone https://github.com/builtbyvish-lab/ZUES.git zues
+```
 
-Try: “Use ZUES to write an 8-second close-up of a person recognizing a friend, realistic expression progression, prompt only.” Or: “Use ZUES to plan a person standing up and picking up a mug, emphasizing weight transfer and contact.”
+Install the folder in your host's supported skill location using the [installation guide](docs/installation.md).
+
+**Example request:** Use ZUES to design an eight-second cinematic close-up of someone recognizing a friend. Preserve facial identity, use a subtle expression transition, and return a prompt only.
+
+## Repository layout
+
+```text
+ZUES/
+├── SKILL.md          # Skill entry point
+├── references/      # Cinematic, director, realistic, human
+├── docs/            # Technical documentation
+├── examples/        # Illustrative prompts
+├── tests/           # Manual acceptance scenarios
+├── provenance/      # Upstream notices and audits
+├── .github/         # Contributor templates
+├── CHANGELOG.md
+└── VALIDATION.md
+```
+
+## Documentation
+
+| Guide | Purpose |
+| --- | --- |
+| [Installation](docs/installation.md) | Local setup |
+| [Architecture](docs/architecture.md) | Routing and module boundaries |
+| [Usage](docs/usage.md) | Briefs and revisions |
+| [Compatibility](docs/compatibility.md) | Host and renderer limitations |
+| [Examples](examples/README.md) | Practical scenarios |
+| [Validation](VALIDATION.md) | Testing scope |
+
+## Contributing and licensing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [license scope](docs/licensing.md), [attribution](provenance/ATTRIBUTION.md) and [human realism sources](provenance/HUMAN-REALISM.md). Upstream notices remain in their original locations.
+
+---
+
+<div align="center">
+
+**VishLabs** · Research. Build. Open-source.
+
+</div>
