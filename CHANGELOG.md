@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.0 — Modular architecture
+- Reorganized reference modules by responsibility: core, cinematography, realism, performance, models and quality.
+- Updated entry-point paths. Reference paths changed; upgrade the complete skill directory.
+- Preserved reference content and licenses; runtime performance not benchmarked.
+
 ## 2.2.0 — Repository cleanup
 - Consolidated repetitive documentation and acceptance criteria; simplified README.
 - Preserved skill behavior, source credits, license texts and historical audit evidence.

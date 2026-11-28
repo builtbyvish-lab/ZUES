@@ -4,7 +4,7 @@
 
 An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for text-to-video and image-to-video prompt engineering.
 
-![Version](https://img.shields.io/badge/version-2.2.0-6366f1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.3.0-6366f1?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
 
 ## What it does
@@ -26,16 +26,25 @@ Load [SKILL.md](SKILL.md) and the relevant reference modules into your assistant
 
 **Try:** Use ZUES to create an eight-second cinematic portrait in which a person recognizes a friend. Preserve facial identity and describe a natural expression transition. Return a prompt only.
 
-## Workflow
+## Architecture
 
 ```mermaid
-flowchart LR
-    A[Brief] --> B[Route]
-    B --> C[Scene ledger]
+flowchart TD
+    A[Creative brief] --> B[SKILL.md: orchestration]
+    B --> C[Core: shot plan and scene ledger]
     C --> D[Domain guidance]
-    D --> E[Prompt]
-    E --> F[Review]
+    D --> E[Cinematography]
+    D --> F[Realism]
+    D --> G[Human performance]
+    E --> H[Model handoff]
+    F --> H
+    G --> H
+    H --> I[Quality review]
+    I --> J[Prompt and settings]
+    I -. revision .-> C
 ```
+
+The diagram describes an assistant instruction workflow, not an executable pipeline.
 
 ## Example
 
@@ -50,7 +59,7 @@ See [more prompt comparisons](examples/prompt-comparison.md). These are illustra
 | Path | Purpose |
 | --- | --- |
 | [SKILL.md](SKILL.md) | Entry point |
-| [references/](references/) | Core, cinematic, director, realistic and human modules |
+| [references/](references/) | Core planning, cinematography, realism, performance, models and quality |
 | [examples/](examples/) | Sample prompts and plans |
 | [tests/](tests/) | Manual acceptance criteria |
 | [docs/](docs/) | Installation and licensing records |

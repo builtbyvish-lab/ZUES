@@ -42,3 +42,6 @@ Manual review only; attach rendered evidence for visual claims.
 
 ## Render evaluation
 Use authorized assets and comparable renderer settings for baseline and structured prompts. Record all attempts, selection criteria, identity, contact, motion, camera, lighting and reference fidelity. Publish only authorized media and disclose edits. No rendered comparison has been performed.
+
+## Architecture acceptance
+Check every reference named by SKILL.md resolves. Confirm domain routing loads only relevant guidance and revision preserves unaffected anchors. These are manual criteria, not executed runtime tests.
