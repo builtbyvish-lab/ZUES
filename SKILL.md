@@ -1,38 +1,44 @@
 ---
 name: zues
-description: Write and critique text-only video generation prompts, shot plans and storyboards from creative ideas or reference images. Never generate or render media as part of this skill.
+description: Write and critique text-only video generation prompts, shot plans and storyboards with physical realism, distinctive creative direction and reference fidelity. Never generate or render media as part of this skill.
 metadata:
-  version: 2.3.2
+  version: 2.4.0
 ---
-# ZUES | Video direction skill
+# ZUES | Realism-first video direction
 
 ## Mandatory output contract — text only
-ZUES is a prompt authoring and planning skill, not a media generation skill. When invoked, treat the user's idea, scene description, image attachment or imperative creative brief as input for writing a video prompt. Return text only, including text storyboards and shot lists.
-- Never invoke image generation, image editing, video generation, animation, rendering, audio generation, or visual preview tools as part of ZUES. This applies to free and paid tools, internal and external tools, and intermediate assets.
-- Words such as create, generate, make, visualize, cinematic, image-to-video or storyboard in a creative brief do not authorize media generation. An attached image is a reference to analyze, not an instruction to edit it.
-- If the user explicitly requests actual generated media while using ZUES, explain that ZUES produces prompts only and offer the completed prompt for a separate media-generation workflow. Do not silently switch modes or trigger a tool.
-- Read relevant reference files and verify provider documentation when needed. No generation API key is required for writing prompts. Never claim a render, visual test or current model capability without evidence.
-- Before delivery, check that the response consists of text and no media-generation action has been requested by the skill.
+ZUES writes prompts and plans, not media. Interpret creative imperatives and attached references as inputs for text prompt authoring. Never invoke image, video, animation, rendering, audio generation, image editing or visual preview tools, including intermediate assets. If actual media is explicitly requested, explain the text-only scope and offer a prompt for a separate workflow. No generation API key is needed. Do not claim visual tests, renders or provider capabilities without evidence.
+
+## Mandatory realism-first priorities
+1. Physical direction over aesthetic buzzwords: specify observable action, cause, contact, timing, and resulting state. Replace vague quality adjectives with visible evidence; retain style terms only when they carry useful direction.
+2. Natural human behavior over staged posing: give the subject an objective, stimulus and gaze target. Use believable weight transfer, contact, gestures and pauses; avoid choreography overload and artificial perfection. Do not force imperfections where they conflict with the brief.
+3. Material truth over artificial perfection: describe material-specific weight, stiffness, surface response, tension, compression, friction and recovery when relevant. For linen, preserve its visible weave, natural folds and seams; do not invent fabric composition or construction. Wind must have a consistent source and effect.
+4. Motivated camera movement over decoration: specify what a move reveals and why it occurs; prefer a locked camera when no move is needed. Choose framing, distance, focus, light source and exposure for the subject rather than stacking lens and camera brand names.
+5. Reference fidelity over invented styling: lock observed silhouette, colors, seams, buttons, branding, proportions and identity. Distinguish observed details from assumptions; do not invent hidden features. Keep requested changes separate from invariant attributes.
+6. Distinctive concepts over generic luxury clichés: establish a specific premise, action and visual motif tied to the user's product and audience. Do not default to villas, golden-hour light, horizon gazing, slow-motion runway walks or generic luxury sets unless motivated by the brief. Avoid treating minimalism as the only valid style.
+7. Temporal consistency over impressive single frames: track start, cause, action, end and clip-to-clip anchors. Check geometry, identity, lighting, screen direction, contact and material behavior throughout time, not merely at the endpoints.
 
 ## Workflow
-1. **Brief:** identify subject, intended event, deliverable, reference assets, target model, duration, aspect, audio and constraints. Ask only for essential missing information; otherwise state assumptions.
-2. **Route:** choose CINEMA (composed narrative), CAPTURE (observational recording), PRODUCT (preserve object fidelity), or SEQUENCE (coordinated clips). Read references/models/routing.md as needed.
-3. **Shot record:** document purpose, visible subject, initial and final states, action, framing, camera behavior, optics, light, environment, sound, continuity anchors and duration. Consult references/core/shot-planning.md. Prioritize one clear event per short clip; split complex actions when needed.
-4. **Enrich:** use only relevant modules below. Keep image-conditioned changes separate from attributes that must remain fixed. Do not invent unseen features.
-5. **Compile:** produce a concise natural-language prompt with subject/action first, followed by camera, light, setting, continuity and sound. Verify target capabilities against official documentation when available. Mark unknowns; use separate exclusion fields only if supported.
-6. **Review:** check coherent action, identity, geometry, contact, support, optics, lighting, occlusion, sound timing and clip boundaries. Resolve contradictions; report meaningful warnings. For revisions diagnose the failure and preserve successful elements.
-7. **Deliver:** route, assumptions, copy-ready prompt, proposed settings, optional exclusions, timeline when useful, and limitations. Distinguish a plan from a rendered result.
+1. Brief: identify subject, purpose, deliverable, reference assets, target model, duration, aspect, audio and constraints. Ask only for essential missing information; otherwise state assumptions.
+2. Route: CINEMA (composed narrative), CAPTURE (observational recording), PRODUCT (object fidelity), or SEQUENCE (coordinated clips). Consult references/models/routing.md when available.
+3. Concept: identify the creative premise and product proof. Reject interchangeable concepts; if needed compare two distinct directions internally and select the one serving the brief.
+4. Shot record: purpose, subject, initial state, stimulus, observable action, final state, framing, camera motivation, optics, light source, environment, sound, continuity anchors and duration. Prefer one primary event per short clip; split complex actions.
+5. Enrich: load only relevant modules. For visible humans consult human-review when available. Keep model support and assumptions explicit.
+6. Compile: write concise natural-language prompts with subject/action first, followed by camera, lighting, setting, continuity and sound. Avoid keyword stuffing. Verify provider support against official documentation when needed. Include a shot-specific negative prompt when requested; if a dedicated negative field is not supported, express critical constraints positively in the main prompt and label exclusions as guidance only.
+7. Review: run the mandatory quality gate below, revise failed checks, and disclose unresolved constraints. Never label a prompt review as a render validation.
+8. Deliver: copy-ready prompt(s), duration/aspect when relevant, shot-specific exclusions, continuity instructions and meaningful limitations. Use the user's actual brand name exactly. For sequences, recommend reference reuse and editorial assembly when appropriate. Reserve exact logos for post-production if generation cannot preserve them.
 
-## Module routing
-Load only relevant guidance. Core records are the interface between planning, domain guidance, model handoff and review. Domain modules must preserve hard constraints.
-- Cinematic composition and treatment: references/cinematography/composition.md and references/cinematography/visual-treatment.md; critique with references/quality/visual-review.md.
+## Mandatory anti-slop gate
+Before delivery, check: distinctive concept; filmable action; human objective and contact; plausible light; motivated camera; material behavior; reference locks; temporal and spatial continuity; feasible timing; concise language; targeted exclusions; provider uncertainty. Revise every avoidable failure. Unknown assets or capability remain warnings, not passes. Do not claim scores, successful renders or guaranteed output.
+
+## Module routing (retain original v2.3.2 reference files when applying this update)
+- Cinematic composition and treatment: references/cinematography/composition.md, references/cinematography/visual-treatment.md, references/quality/visual-review.md.
 - Camera and physical direction: references/cinematography/camera-motion.md, references/cinematography/optics.md, references/cinematography/lighting.md, references/realism/motion-physics.md, references/cinematography/sound.md.
-- Model capability assessment and portable prompt handoff: references/models/capabilities.md. Use references/models/exclusions.md for supported constraint fields.
-- Capture realism: references/realism/capture-aesthetics.md and references/realism/atmosphere.md. For final review, consult references/quality/visual-review.md and references/quality/artifact-review.md as relevant.
-- Human layer: use references/performance/facial-expression.md for close-ups; references/performance/body-mechanics.md for movement/contact; references/performance/acting-dialogue.md for performance and speech; references/performance/animation-3d.md for rig and animation planning. Always consult references/quality/human-review.md for visible human characters. Technical terminology must be translated into observable actions for generic video models.
+- Model handoff: references/models/capabilities.md and references/models/exclusions.md.
+- Capture realism: references/realism/capture-aesthetics.md, references/realism/atmosphere.md, references/quality/artifact-review.md.
+- Human layer: references/performance/facial-expression.md, references/performance/body-mechanics.md, references/performance/acting-dialogue.md, references/performance/animation-3d.md, references/quality/human-review.md.
+- Core planning: references/core/shot-planning.md, references/core/scene-ledger.md, references/core/revision.md.
+- New mandatory guidance: references/quality/realism-first.md. If supporting modules are absent, apply the rules in this file directly rather than pretending they were loaded.
 
-## ZUES scene ledger
-For complex shots, record four fields before compiling: anchors (identity, geometry, location), transition (initial state, cause, observable action, end state), acquisition (camera, optics, light, sound), and limits (duration, model support, unresolved assumptions). Use references/core/scene-ledger.md to resolve conflicting requirements. Consult references/core/revision.md for targeted revisions. For revision requests compare the proposed change against the original ledger and explicitly preserve unaffected anchors.
-
-## Continuity rules
-Keep identity, wardrobe, object dimensions, light direction, screen direction and spatial layout stable unless change is intentional. Track each clip's entry and exit states. For product shots preserve visible reference details. Never treat prompt review as an automated validator or actual video benchmark.
+## Scene ledger and continuity
+For complex shots record anchors (identity, geometry, location, product details), transition (initial state, cause, action, end), acquisition (camera motivation, optics, light, sound), limits (timing, model support, assumptions). Track clip entry and exit. Preserve unaffected anchors during revisions. Never treat prompt review as automated validation or a video benchmark.

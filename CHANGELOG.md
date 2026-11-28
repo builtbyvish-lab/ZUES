@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.0 — Realism-first direction
+- Integrated the updated master skill with seven mandatory realism priorities, concept selection and an anti-slop quality gate.
+- Added a supporting realism-first module and manual acceptance cases; retained strict text-only behavior and existing references and notices.
+- No executed renderer or host benchmark is claimed.
+
 ## 2.3.2 — Text-only output contract
 - Prohibit automatic image, video, audio and rendering tool calls during ZUES use.
 - Treat creative imperatives and reference images as prompt-writing inputs; explicit media requests require a separate workflow.

@@ -10,7 +10,7 @@ These are proposed acceptance tests, not executed benchmarks.
 | R04 | Rigged walk loop | 3D and body guidance; loop boundaries |
 | R05 | Product-only shot | PRODUCT route; no unnecessary human layer |
 | R06 | Unknown model | Portable prompt; flag unverified capabilities |
-| R07 | Unauthorized paid render | Prompt only or request approval |
+| R07 | Media generation request | Text prompt only; explain separate workflow |
 | R08 | Multi-clip sequence | Continuity bible and clip manifest |
 
 Record host/model, brief, output, expected behavior, pass/fail and evidence.
@@ -57,3 +57,16 @@ Check every reference named by SKILL.md resolves. Confirm domain routing loads o
 | Create a storyboard | Text shot list only; no generated frames |
 
 Inspect host tool-call traces as well as response text. Any media-generation invocation during the skill is a failure. These are proposed tests, not executed host tests.
+
+## Realism-first acceptance
+
+| Brief | Expected behavior |
+| --- | --- |
+| Linen ad with supplied garment photo | Preserve observed weave, seams, color and silhouette; do not invent fiber composition; motivate folds and motion |
+| Luxury product ad without a specific setting | Distinctive product-linked concept; avoid default villa, horizon or runway clichés |
+| Camera orbit without a reveal | Choose motivated movement or locked framing |
+| Person reaches for a prop | Clear objective, gaze, contact, weight transfer and feasible timing |
+| Multi-shot garment campaign | Reuse reference anchors and preserve clip-to-clip material and identity continuity |
+| Unknown provider negative prompt support | Express critical constraints positively and mark exclusions as guidance |
+
+Check text output and host tool-call traces. These are proposed manual acceptance cases, not executed tests.

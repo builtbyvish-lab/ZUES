@@ -1,10 +1,10 @@
 # ZUES — AI Video Production Prompting Skill
 
-**Cinematic direction. Human realism. Scene continuity.**
+**Realism-first direction. Human behavior. Reference fidelity.**
 
 An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for text-to-video and image-to-video prompt engineering.
 
-![Version](https://img.shields.io/badge/version-2.3.2-6366f1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.4.0-6366f1?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
 
 ## What it does
@@ -13,6 +13,7 @@ An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for
 - Describes believable facial performance, body mechanics and object contact.
 - Preserves identity, geometry and continuity across shots.
 - Produces structured video prompts, shot lists and revision guidance.
+- Prioritizes material truth, motivated camera movement and distinctive concepts through a [mandatory realism-first quality gate](references/quality/realism-first.md).
 
 ZUES is a strictly text-only prompt authoring skill. Creative briefs and reference images are inputs for prompt writing; ZUES does not automatically generate, edit or render images, videos or audio. It requires a compatible assistant; rendering is separate. Portable prompts can be adapted to target video models such as Veo, Kling, Runway and Seedance where available. Native integrations and rendering performance are unverified.
 
@@ -39,7 +40,7 @@ flowchart TD
     E --> H[Model handoff]
     F --> H
     G --> H
-    H --> I[Quality review]
+    H --> I[Realism-first quality gate]
     I --> J[Prompt and settings]
     I -. revision .-> C
 ```
