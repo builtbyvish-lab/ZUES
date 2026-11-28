@@ -2,7 +2,7 @@
 name: zues
 description: Plan and critique cinematic, documentary, product and multi-shot AI video prompts with human performance, motion continuity and 3D animation guidance.
 metadata:
-  version: 2.1.0
+  version: 2.2.0
 ---
 # ZUES | Video direction skill
 

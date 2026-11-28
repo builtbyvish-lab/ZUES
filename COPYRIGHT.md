@@ -1,0 +1,3 @@
+# Copyright and license scope
+
+VishLabs is the maintainer's personal brand. The root LICENSE states MIT and identifies VISHLABS in its notice. Original contributions are offered under MIT to the extent their rights holders can grant that license. No assignment, registration, exclusive ownership or clean-room status is established by this notice. AI assistance was used in development and documentation; legal authorship and ownership have not been independently determined. Third-party terms and historical credits remain in NOTICE.md and licenses/. Contributors retain rights unless separately assigned under valid agreements.

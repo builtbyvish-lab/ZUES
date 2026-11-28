@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0 — Licensing governance
+- Added baseline file inventory, source register, risk register, release checklist and contribution policy.
+- Retained MIT and third-party notices; no change to prompt behavior.
+- Outstanding source verification, similarity review and historical audit remain open. Not a legal certification.
+
 ## 2.1.0 — Documentation maintenance
 - Consolidated third-party credits into NOTICE.md and relocated unchanged license texts and historical records.
 - Retained the root MIT license and existing skill behavior.

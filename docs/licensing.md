@@ -16,3 +16,6 @@ VishLabs is the personal project brand used by the repository maintainer, not a 
 - Newly written prose is not evidence of clean-room independence. Prior exposure, potential derivative material and earlier public commits remain relevant.
 
 See [third-party notices](../NOTICE.md), [historical attribution](history/source-attribution.md), [human realism source review](history/human-realism.md), and original notices in [licenses/](../licenses/). This is a document-based review, not a legal opinion or a verified chain-of-title audit. Review any remaining derivative material before making exclusive ownership claims.
+
+## v2.2.0 governance
+See the [baseline audit](../compliance/LICENSE_AUDIT.md), [source register](../compliance/SOURCE_REGISTER.md), [file manifest](../compliance/FILE_MANIFEST.json) and [open risks](../compliance/RISK_REGISTER.md). These are evidence records, not a certification.
