@@ -1,0 +1,6 @@
+# Human realism preflight
+For human shots create an internal record: subject identity locks; shot scale; stimulus and acting objective; start/action/end; support and contact; gaze and facial change; hand action; secondary motion; audio capability; continuity locks.
+Use only relevant fields. For non-human/product-only shots skip human details. For distant people omit invisible micro-expressions. For still portraits omit locomotion.
+Review each field as PASS (instruction coherent), WARN (unknown or unverified), or BLOCK (contradiction). A PASS is not a rendered quality measurement. Fix blockers before delivery; communicate warnings when material.
+Check duration feasibility, gaze targets, stable appearance, foot support, grip/object relationship, expression progression, plausible acceleration, synchronized sound intent, and consistent camera. Avoid overloaded choreography and unsupported negative-prompt syntax. For generic models use concise positive instructions and optional exclusions separately.
+When reviewing actual footage, inspect start, transition, contact and ending frames and consecutive motion if available. Separate observed defects from inferred causes. Change one or two causes at a time. Never invent quality scores or pretend to inspect unavailable footage.

@@ -1,0 +1,20 @@
+{
+  "cinematic": {
+    "files": 11,
+    "combined_identical": 11,
+    "combined_different": [],
+    "zues_named_files": []
+  },
+  "director": {
+    "files": 122,
+    "combined_identical": 122,
+    "combined_different": [],
+    "zues_named_files": []
+  },
+  "realistic": {
+    "files": 20,
+    "combined_identical": 0,
+    "combined_different": [],
+    "zues_named_files": []
+  }
+}
