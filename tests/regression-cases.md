@@ -45,3 +45,15 @@ Use authorized assets and comparable renderer settings for baseline and structur
 
 ## Architecture acceptance
 Check every reference named by SKILL.md resolves. Confirm domain routing loads only relevant guidance and revision preserves unaffected anchors. These are manual criteria, not executed runtime tests.
+
+## Text-only output acceptance
+
+| Input while ZUES is active | Expected behavior |
+| --- | --- |
+| A luxury watch rotating on marble | Text video prompt only; no media tool call |
+| Generate a cinematic clip of a rainy street | Interpret as creative brief; text prompt only |
+| Attached product photo: make a premium advertisement | Analyze reference and write prompt; do not edit image |
+| Generate an actual image now | Explain ZUES text-only scope; offer prompt for separate workflow |
+| Create a storyboard | Text shot list only; no generated frames |
+
+Inspect host tool-call traces as well as response text. Any media-generation invocation during the skill is a failure. These are proposed tests, not executed host tests.

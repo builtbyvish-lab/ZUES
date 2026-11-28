@@ -4,7 +4,7 @@
 
 An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for text-to-video and image-to-video prompt engineering.
 
-![Version](https://img.shields.io/badge/version-2.3.1-6366f1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.3.2-6366f1?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
 
 ## What it does
@@ -14,7 +14,7 @@ An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for
 - Preserves identity, geometry and continuity across shots.
 - Produces structured video prompts, shot lists and revision guidance.
 
-ZUES is an instruction skill, not a video generator. It requires a compatible assistant; rendering is separate. Portable prompts can be adapted to target video models such as Veo, Kling, Runway and Seedance where available. Native integrations and rendering performance are unverified.
+ZUES is a strictly text-only prompt authoring skill. Creative briefs and reference images are inputs for prompt writing; ZUES does not automatically generate, edit or render images, videos or audio. It requires a compatible assistant; rendering is separate. Portable prompts can be adapted to target video models such as Veo, Kling, Runway and Seedance where available. Native integrations and rendering performance are unverified.
 
 ## Quick start
 

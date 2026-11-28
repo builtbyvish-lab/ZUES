@@ -1,13 +1,18 @@
 ---
 name: zues
-description: Plan and critique cinematic, documentary, product and multi-shot AI video prompts with human performance, motion continuity and 3D animation guidance.
+description: Write and critique text-only video generation prompts, shot plans and storyboards from creative ideas or reference images. Never generate or render media as part of this skill.
 metadata:
-  version: 2.3.1
+  version: 2.3.2
 ---
 # ZUES | Video direction skill
 
-## Contract
-Default to prompt-only. No additional generation API key is required for the instruction workflow. Do not call paid or external rendering services without authorization. Never claim a render, visual test or current model capability without evidence.
+## Mandatory output contract — text only
+ZUES is a prompt authoring and planning skill, not a media generation skill. When invoked, treat the user's idea, scene description, image attachment or imperative creative brief as input for writing a video prompt. Return text only, including text storyboards and shot lists.
+- Never invoke image generation, image editing, video generation, animation, rendering, audio generation, or visual preview tools as part of ZUES. This applies to free and paid tools, internal and external tools, and intermediate assets.
+- Words such as create, generate, make, visualize, cinematic, image-to-video or storyboard in a creative brief do not authorize media generation. An attached image is a reference to analyze, not an instruction to edit it.
+- If the user explicitly requests actual generated media while using ZUES, explain that ZUES produces prompts only and offer the completed prompt for a separate media-generation workflow. Do not silently switch modes or trigger a tool.
+- Read relevant reference files and verify provider documentation when needed. No generation API key is required for writing prompts. Never claim a render, visual test or current model capability without evidence.
+- Before delivery, check that the response consists of text and no media-generation action has been requested by the skill.
 
 ## Workflow
 1. **Brief:** identify subject, intended event, deliverable, reference assets, target model, duration, aspect, audio and constraints. Ask only for essential missing information; otherwise state assumptions.

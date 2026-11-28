@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.2 — Text-only output contract
+- Prohibit automatic image, video, audio and rendering tool calls during ZUES use.
+- Treat creative imperatives and reference images as prompt-writing inputs; explicit media requests require a separate workflow.
+- Added manual regression cases for unintended media generation. Host enforcement remains unverified.
+
 ## 2.3.1 — File review and consolidation
 - Consolidated overlapping model capability and handoff guidance into one module; merged duplicate mug example into prompt comparisons.
 - Fixed stale documentation references and clarified general quality review routing.
