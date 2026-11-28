@@ -1,10 +1,10 @@
 <div align="center">
 
-# Z U E S
+# ZUES — AI Video Production Prompting Skill
 
 **Intelligent video direction. Human realism. Creative control.**
 
-An open-source video direction skill developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
+An open-source AI video production prompting skill developed and maintained by [VishLabs](https://github.com/builtbyvish-lab).
 
 ![Version](https://img.shields.io/badge/version-2.2.0-6366f1?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
@@ -19,9 +19,11 @@ An open-source video direction skill developed and maintained by [VishLabs](http
 
 ## Overview
 
-ZUES turns creative briefs into structured video-generation prompts through modular guidance for cinematic direction, capture realism, physical continuity and human performance. It is an instruction skill, not a trained model, renderer or API client. Prompt-only use requires no additional generation API key; host assistants and renderers have separate requirements.
+ZUES is a model-independent AI video production prompting skill and storyboarding framework for text-to-video and image-to-video workflows. It turns creative briefs into structured, shot-by-shot prompts with camera movement, lighting, motion physics, human performance and continuity controls. It is an instruction skill, not a trained model, renderer or API client. Prompt-only use requires no additional generation API key; host assistants and renderers have separate requirements.
 
 VishLabs is a personal open-source project. ZUES combines its own shot-planning workflow with modular guidance for turning creative ideas into coherent, physically grounded video prompts.
+
+For AI filmmaking, ZUES can prepare portable prompts intended for workflows involving Veo, Google Flow, Kling, Runway, Sora, Wan and Seedance. These are potential target workflows, not verified integrations or claims of current model availability. Check official provider documentation before using model-specific controls.
 
 ## Design principles
 
@@ -63,9 +65,18 @@ This diagram describes the instruction workflow, not executable inference. See [
 git clone https://github.com/builtbyvish-lab/ZUES.git zues
 ```
 
-Install the folder in your host's supported skill location using the [installation guide](docs/installation.md).
+Install the folder in your host's supported skill location using the [installation guide](docs/installation.md). For ChatGPT, Claude, Gemini, Cursor, Codex or other assistants that can read local files or attachments, provide SKILL.md and its referenced modules, then ask the assistant to use ZUES. Native skill discovery varies by host and has not been tested across all these clients.
 
 **Example request:** Use ZUES to design an eight-second cinematic close-up of someone recognizing a friend. Preserve facial identity, use a subtle expression transition, and return a prompt only.
+
+## Prompt comparison
+
+| Basic input | ZUES-style structured prompt |
+| --- | --- |
+| A woman picks up a coffee mug. | Medium-wide locked shot. She shifts weight forward, plants her feet, reaches for the mug, closes her fingers around its handle and lifts it smoothly. Keep the mug geometry, hand contact and light direction consistent. |
+| Make a cinematic shoe advertisement. | A stationary shoe on a matte plinth. A slow lateral camera slide reveals stitching and texture under a broad stationary light. Preserve visible branding, silhouette and color. |
+
+These examples demonstrate prompt structure only; no rendered video or comparative performance result is claimed. See [full prompt comparisons](examples/prompt-comparison.md) and [demo evaluation protocol](docs/demo-evaluation.md).
 
 ## Repository layout
 
