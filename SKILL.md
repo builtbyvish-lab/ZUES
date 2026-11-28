@@ -2,7 +2,7 @@
 name: zues
 description: Plan and critique cinematic, documentary, product and multi-shot AI video prompts with human performance, motion continuity and 3D animation guidance.
 metadata:
-  version: 2.3.0
+  version: 2.3.1
 ---
 # ZUES | Video direction skill
 
@@ -22,8 +22,8 @@ Default to prompt-only. No additional generation API key is required for the ins
 Load only relevant guidance. Core records are the interface between planning, domain guidance, model handoff and review. Domain modules must preserve hard constraints.
 - Cinematic composition and treatment: references/cinematography/composition.md and references/cinematography/visual-treatment.md; critique with references/quality/visual-review.md.
 - Camera and physical direction: references/cinematography/camera-motion.md, references/cinematography/optics.md, references/cinematography/lighting.md, references/realism/motion-physics.md, references/cinematography/sound.md.
-- Model handoff: references/models/capabilities.md, references/models/model-notes.md and references/models/exclusions.md. Use references/models/prompt-handoff.md for generic handoff guidance.
-- Capture realism: references/realism/capture-aesthetics.md, references/realism/atmosphere.md and references/quality/artifact-review.md.
+- Model capability assessment and portable prompt handoff: references/models/capabilities.md. Use references/models/exclusions.md for supported constraint fields.
+- Capture realism: references/realism/capture-aesthetics.md and references/realism/atmosphere.md. For final review, consult references/quality/visual-review.md and references/quality/artifact-review.md as relevant.
 - Human layer: use references/performance/facial-expression.md for close-ups; references/performance/body-mechanics.md for movement/contact; references/performance/acting-dialogue.md for performance and speech; references/performance/animation-3d.md for rig and animation planning. Always consult references/quality/human-review.md for visible human characters. Technical terminology must be translated into observable actions for generic video models.
 
 ## ZUES scene ledger

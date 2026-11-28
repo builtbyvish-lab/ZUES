@@ -4,7 +4,7 @@
 
 An open-source agent skill by [VishLabs](https://github.com/builtbyvish-lab) for text-to-video and image-to-video prompt engineering.
 
-![Version](https://img.shields.io/badge/version-2.3.0-6366f1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.3.1-6366f1?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-18181b?style=flat-square)](LICENSE)
 
 ## What it does
@@ -52,7 +52,7 @@ The diagram describes an assistant instruction workflow, not an executable pipel
 
 **Structured prompt:** Medium-wide locked shot. The person shifts their weight onto planted feet, reaches toward the mug, closes their fingers around its handle, and lifts it smoothly. Maintain consistent identity, object geometry, hand contact and light direction.
 
-See [more prompt comparisons](examples/prompt-comparison.md). These are illustrative text examples, not rendered benchmarks.
+See [prompt comparisons](examples/prompt-comparison.md), [cinematic portrait](examples/cinematic/portrait.md), [product film](examples/product/garment.md) and [3D walk cycle](examples/3d-animation/walk-cycle.md). These are illustrative text examples, not rendered benchmarks.
 
 ## Project layout
 

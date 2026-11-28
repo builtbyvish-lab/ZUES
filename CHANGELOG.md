@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.1 — File review and consolidation
+- Consolidated overlapping model capability and handoff guidance into one module; merged duplicate mug example into prompt comparisons.
+- Fixed stale documentation references and clarified general quality review routing.
+- Preserved licenses, historical records and all distinct domain guidance. Update the complete skill directory. No runtime benchmark or legal certification.
+
 ## 2.3.0 — Modular architecture
 - Reorganized reference modules by responsibility: core, cinematography, realism, performance, models and quality.
 - Updated entry-point paths. Reference paths changed; upgrade the complete skill directory.

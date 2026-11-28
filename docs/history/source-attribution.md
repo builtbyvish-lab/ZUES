@@ -7,4 +7,4 @@ Historical sources:
 - Video Director — UniqAI, https://github.com/uniqaiapp/video-director (MIT outside references; CC BY 4.0 for references, https://creativecommons.org/licenses/by/4.0/).
 - Realistic Video Prompting — HiAPIAI (MIT; see retained copyright notice).
 
-See retained LICENSE files and HUMAN-REALISM.md. The rewrite is informed by the project's existing requirements and is not represented as clean-room development. No endorsement implied.
+See [retained license files](../../licenses/) and [human realism source review](human-realism.md). The rewrite is informed by the project's existing requirements and is not represented as clean-room development. No endorsement implied.
